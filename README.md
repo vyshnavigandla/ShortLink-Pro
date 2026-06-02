@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # URL Shortener Service
 
 > API to create short urls using Node, Express and MongoDB
@@ -150,6 +150,3 @@ This project helped strengthen skills in:
 
 M.Tech Student
 
-
->>>>>>> c478af9eb6b0ead528f8cf5e34c7ee47b544831f
-"# ShortLink-Pro" 
