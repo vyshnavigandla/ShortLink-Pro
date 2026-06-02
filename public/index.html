@@ -1,0 +1,455 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>ShortLink Pro — URL Shortener</title>
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- GOOGLE FONT -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+
+    <div class="nav-inner">
+
+      <div class="logo">
+        <i class="fa-solid fa-link"></i>
+        <span>ShortLink<strong>Pro</strong></span>
+      </div>
+
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How It Works</a>
+      </nav>
+
+    </div>
+
+  </header>
+
+
+
+  <!-- HERO -->
+  <section class="hero" id="shorten">
+
+    <div class="hero-inner">
+
+      <div class="hero-text">
+
+        <h1>
+          Great connections <br />
+          start with a
+          <span class="highlight">short link</span>
+        </h1>
+
+        <p class="hero-sub">
+          Convert long URLs into short,
+          clean and shareable links instantly.
+        </p>
+
+
+
+        <!-- SHORTENER -->
+        <div class="shortener-widget">
+
+          <div class="widget-header">
+
+            <span class="widget-tab active">
+              <i class="fa-solid fa-link"></i>
+              Shorten a URL
+            </span>
+
+          </div>
+
+
+          <div class="widget-body">
+
+            <div class="input-row">
+
+              <div class="url-input-wrap">
+
+                <i class="fa-solid fa-link input-icon"></i>
+
+                <input
+                  type="text"
+                  id="urlInput"
+                  placeholder="Paste your long URL here..." />
+
+              </div>
+
+
+              <button
+                id="shortenBtn"
+                class="btn-primary shorten-btn">
+
+                <span class="btn-text">
+                  Shorten URL
+                </span>
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+              </button>
+
+            </div>
+
+
+
+            <!-- RESULT -->
+            <div class="result-area" id="resultBox">
+
+              <div class="result-success">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+                <span>
+                  Your short link is ready!
+                </span>
+
+              </div>
+
+
+              <div class="result-row">
+
+                <input
+                  type="text"
+                  id="shortUrl"
+                  readonly />
+
+
+                <button id="copyBtn">
+
+                  <i class="fa-regular fa-copy"></i>
+                  Copy
+
+                </button>
+
+
+                <button id="visitBtn">
+
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  Open
+
+                </button>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+
+  <!-- FEATURES -->
+  <section class="products" id="features">
+
+    <div class="section-inner">
+
+      <div class="section-head center">
+
+        <p class="eyebrow">
+          URL Shortener Features
+        </p>
+
+        <h2>
+          Everything needed <br />
+          for link shortening
+        </h2>
+
+      </div>
+
+
+
+      <div class="product-grid single-card">
+
+        <div class="product-card">
+
+          <div class="pc-img url-bg">
+
+            <i class="fa-solid fa-link fa-3x"></i>
+
+          </div>
+
+
+
+          <div class="pc-body">
+
+            <div class="pc-icon-row">
+
+              <div class="pc-icon-sm">
+
+                <i class="fa-solid fa-link"></i>
+
+              </div>
+
+
+              <span class="pc-name">
+                URL Shortener
+              </span>
+
+
+              <i class="fa-solid fa-arrow-up-right pc-arrow"></i>
+
+            </div>
+
+
+
+            <p>
+              A fast and secure URL shortening
+              system built using Node.js,
+              Express.js and MongoDB.
+            </p>
+
+
+
+            <ul class="pc-features">
+
+              <li>
+                <i class="fa-solid fa-check"></i>
+                Instant URL shortening
+              </li>
+
+              <li>
+                <i class="fa-solid fa-check"></i>
+                Fast redirection system
+              </li>
+
+              <li>
+                <i class="fa-solid fa-check"></i>
+                MongoDB database integration
+              </li>
+
+              <li>
+                <i class="fa-solid fa-check"></i>
+                Copy & share functionality
+              </li>
+
+            </ul>
+
+
+
+            <a href="#" class="btn-primary sm">
+              Try Now
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works" id="how-it-works">
+
+    <div class="section-inner">
+
+      <div class="section-head center">
+
+        <p class="eyebrow">
+          Simple process
+        </p>
+
+        <h2>
+          Up and running in 3 steps
+        </h2>
+
+      </div>
+
+
+
+      <div class="steps-row">
+
+        <!-- STEP 1 -->
+        <div class="step">
+
+          <div class="step-num">
+            01
+          </div>
+
+
+          <div class="step-icon">
+
+            <i class="fa-solid fa-paste"></i>
+
+          </div>
+
+
+          <h3>
+            Paste your URL
+          </h3>
+
+
+          <p>
+            Copy any long URL and
+            paste it into the input field.
+          </p>
+
+        </div>
+
+
+
+        <div class="step-connector">
+
+          <i class="fa-solid fa-arrow-right"></i>
+
+        </div>
+
+
+
+        <!-- STEP 2 -->
+        <div class="step">
+
+          <div class="step-num">
+            02
+          </div>
+
+
+          <div class="step-icon">
+
+            <i class="fa-solid fa-gear"></i>
+
+          </div>
+
+
+          <h3>
+            Generate instantly
+          </h3>
+
+
+          <p>
+            Click the shorten button
+            and generate a short URL instantly.
+          </p>
+
+        </div>
+
+
+
+        <div class="step-connector">
+
+          <i class="fa-solid fa-arrow-right"></i>
+
+        </div>
+
+
+
+        <!-- STEP 3 -->
+        <div class="step">
+
+          <div class="step-num">
+            03
+          </div>
+
+
+          <div class="step-icon">
+
+            <i class="fa-solid fa-share-nodes"></i>
+
+          </div>
+
+
+          <h3>
+            Copy & Share
+          </h3>
+
+
+          <p>
+            Copy the generated short link
+            and share it anywhere.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+
+
+  <!-- FOOTER -->
+  <footer>
+
+    <div class="footer-inner">
+
+      <div class="footer-top">
+
+        <div class="footer-brand">
+
+          <div class="logo dark">
+
+            <i class="fa-solid fa-link"></i>
+
+            <span>
+              ShortLink<strong>Pro</strong>
+            </span>
+
+          </div>
+
+
+          <p>
+            A fast and secure URL shortener
+            built with Node.js, Express.js
+            and MongoDB.
+          </p>
+
+        </div>
+
+      </div>
+
+
+
+      <div class="footer-bottom">
+
+        <p>
+          © 2026 ShortLink Pro.
+          All rights reserved.
+        </p>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
+```
